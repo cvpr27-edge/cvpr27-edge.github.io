@@ -1,0 +1,133 @@
+/* Retain the light EDGE palette and Bootstrap's native type scale and grid. */
+:root {
+  --edge-accent: #087E93;
+  --edge-accent-deep: #08546a;
+  --edge-muted: #596d77;
+  --portrait-size: 200px;
+  color-scheme: light;
+}
+html {
+  scroll-padding-top: 4.5rem;
+  scroll-behavior: smooth;
+}
+a { color: var(--edge-accent-deep); }
+a:hover, .hero h1 span { color: var(--edge-accent); }
+:focus-visible { outline: 3px solid var(--edge-accent); outline-offset: 3px; }
+.skip:focus { display: block; padding: .65rem 1rem; }
+
+.navbar-brand strong { color: #123b4d; }
+.nav-link[aria-current="location"] {
+  color: var(--edge-accent-deep);
+  text-decoration: underline;
+  text-decoration-color: var(--edge-accent);
+  text-underline-offset: .35em;
+  text-decoration-thickness: 2px;
+}
+/* Match J2PSI's banner width independently of EDGE's Bootstrap text grid. */
+.banner {
+  display: block;
+  width: 92%;
+  max-width: 1160px;
+  height: auto;
+  margin-inline: auto;
+}
+.hero h1 { line-height: inherit; }
+
+/* Keep EDGE's spacing and full-width section dividers. */
+main > section { display: flow-root; padding-bottom: 1.5rem; }
+main > hr { margin: 1rem 0 2.5rem; }
+section > .h1 { margin: 0 calc(-.5 * var(--bs-gutter-x)) 2rem; }
+.edge-info {
+  background: #f4fafb;
+  border-left: 4px solid var(--edge-accent);
+  padding: 17px 22px;
+  border-radius: 0 7px 7px 0;
+}
+.site-history, .hint { font-size: .92rem; color: var(--edge-muted); }
+.topics { margin: 0 0 1rem .75rem; }
+.topics ul { list-style: circle; margin: 0 0 0 1.25rem; }
+summary { width: fit-content; }
+summary::marker { color: var(--edge-accent); font-size: .85em; }
+summary:hover { color: var(--edge-accent-deep); }
+
+/* Both grids and the dialog use the same portrait framing. */
+.hint { margin: -1.5rem 0 1rem; }
+.edge-col { padding-bottom: 22px; }
+.person h3 { margin: .65rem 0 .12rem; font-size: 1.35rem; }
+.person a { text-decoration: none; }
+.person a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.person p { color: grey; margin-bottom: .15rem; }
+.portrait {
+  display: block;
+  margin-inline: auto;
+  width: min(var(--portrait-size), 100%);
+  aspect-ratio: 1;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  border-radius: 50%;
+}
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 24%;
+  background: #eaf2f4;
+  border: 3px solid #e2eff2;
+}
+button.portrait:hover img, button.portrait:focus-visible img { border-color: var(--edge-accent); }
+
+body:has(dialog[open]) { overflow: hidden; }
+#profile {
+  color: var(--bs-body-color);
+  background: white;
+  width: min(32rem, 100% - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overscroll-behavior: contain;
+  border: 1px solid #e2eff2;
+  border-radius: .9rem;
+  box-shadow: 0 1rem 4rem #123b4d30;
+  text-align: center;
+  padding: 2rem;
+}
+#profile::backdrop { background: rgb(13 39 50 / 46%); }
+#profile .dismiss { position: absolute; right: .6rem; top: .6rem; padding: .8rem; }
+#profile-photo { width: min(11rem, 54%, 29dvh); }
+#profile-name { font-size: 1.6rem; color: var(--edge-accent-deep); margin: 1rem 0 .18rem; }
+#profile-affiliation { color: var(--edge-muted); }
+#profile-bio { line-height: 1.6; text-align: left; }
+#profile-site { text-underline-offset: .2em; }
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  html { scroll-padding-top: 6rem; }
+  .navbar-nav { --bs-navbar-nav-link-padding-x: .35rem; }
+}
+@media (max-width: 991.98px) {
+  /* Let the menu close without moving the selected section. */
+  .navbar > .container { position: relative; }
+  #navbarNav {
+    position: absolute;
+    top: calc(100% + var(--bs-navbar-padding-y));
+    inset-inline: 0;
+    background: var(--bs-tertiary-bg);
+    padding-inline: var(--bs-gutter-x, 1.5rem);
+    box-shadow: 0 .35rem .45rem rgb(18 59 77 / 8%);
+  }
+  #navbarNav.show { max-height: calc(100dvh - 4rem); overflow-y: auto; }
+  .navbar-brand { font-size: clamp(1rem, 5.3vw, 1.25rem); margin-right: .25rem; }
+}
+@media (max-width: 767.98px) {
+  :root { --portrait-size: 152px; }
+  .banner { width: 100%; }
+  #profile { padding: 1.5rem; }
+  .topics { margin-left: 0; }
+  .topics ul { margin-left: .25rem; }
+}
+@media (max-width: 359.98px) {
+  .navbar-brand { font-size: 1rem; }
+  .navbar-toggler { padding-inline: .45rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

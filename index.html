@@ -1,194 +1,281 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>CVPR 2027 EDGE Workshop | Efficient and On-Device Generation</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
-    <style>
-        .responsive-image {
-            width: 50%;
-            height: auto;
-        }
-        .responsive-image img {
-            width: 100%;
-            height: auto;
-        }
-    </style>
-  
-    <style>
-      :root { --edge-accent: #087E93; --edge-accent-deep: #08546a; }
-      html { scroll-behavior:smooth; }
-      .navbar-brand strong {color:#123b4d}
-      a {color:var(--edge-accent-deep)}
-      a:hover {color:var(--edge-accent)}
-      .responsive-image {width:50%;}
-      .responsive-image img {width:100%;height:auto;object-fit:contain;}
-      .edge-speaker-grid .edge-col, .edge-organizer-grid .edge-col {padding-bottom:22px;}
-      .edge-speaker-grid .rounded-circle {width:200px;height:200px;max-width:100%;object-fit:cover;object-position:center 24%;background:#eaf2f4;border:3px solid #e2eff2;}
-      .edge-organizer-grid .rounded-circle {width:200px;height:200px;max-width:100%;object-fit:cover;object-position:center 24%;background:#eaf2f4;border:3px solid #e2eff2;}
-      .edge-speaker-grid a, .edge-organizer-grid a {text-decoration:none;}
-      .edge-speaker-grid h3 {font-size:1.35rem;margin-top:.65rem;margin-bottom:.12rem;}
-      .edge-organizer-grid h5 {font-size:1.35rem;margin-top:.65rem;margin-bottom:.12rem;}
-      .edge-speaker-grid p, .edge-organizer-grid p {margin-bottom:.15rem;}
-      .edge-status {font-size:.82rem;color:var(--edge-accent-deep);display:block;margin-top:5px;}
-      .edge-info {background:#f4fafb;border-left:4px solid var(--edge-accent);padding:17px 22px;border-radius:0 7px 7px 0;}
-      .site-history {font-size:.92rem;color:#596d77;}
-      @media (max-width:767px) {.responsive-image {width:88%} .edge-speaker-grid .rounded-circle {width:152px;height:152px} .edge-organizer-grid .rounded-circle {width:152px;height:152px}}
-    </style>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CVPR 2027 EDGE Workshop | Efficient and On-Device Generation</title>
+  <meta name="description" content="Explore the speakers, call for papers, and dates for the Fourth Workshop on Efficient and On-Device Generation (EDGE) at CVPR 2027 in Seattle.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
-  <body>
-
-
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
-      <div class="container">
-        <a class="navbar-brand" href="#">
-          <strong>CVPR 2027 EDGE Workshop</strong>
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="#overview">Overview and Call for Papers</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#speakers">Speakers</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#schedule">Schedule</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#organizers">Organizers</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#dates">Important Dates</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-
-
-    <div class="container">
-    <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
-      
-
-<!--      <img src="edge_pics/cvpr_2024.jpg" width="600">-->
-
-	<div class="responsive-image">
-        <img src="edge_pics/cvpr_2027_tight.png" width="600" alt="CVPR 2027, Seattle">
-    </div>
-		<!-- <rect width="100%" height="100%"></rect> -->
-        <!-- <span> </span>  -->
-		
-		<div class="text-center">
-		<span class="fs-1"><b>The 4th Workshop on <span style="color:#087E93">E</span>fficient and On-<span style="color:#087E93">D</span>evice <span style="color:#087E93">Ge</span>neration (<span style="color:#087E93">EDGE</span>)</b> </span>
-		</div>
-		 
-		<ul class="nav nav-pills">
-			<h2>CVPR 2027, Seattle, Washington · June 20 or 21 (exact date TBA)</h2>
-	
-<!--      <li class="nav-item"><a href="#papers" class="nav-link active" aria-current="page">Papers</a></li>-->
-<!--      <li class="nav-item"><a href="#speakers" class="nav-link active" aria-current="page">Speakers</a></li>-->
+<body id="top">
+<a class="visually-hidden-focusable skip" href="#overview">Skip to overview</a>
+<nav aria-label="Workshop" class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#top"><strong>CVPR 2027 EDGE Workshop</strong></a>
+    <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li><a class="nav-link" href="#overview">Overview</a></li>
+        <li><a class="nav-link papers" href="#cfp">Call for Papers</a></li>
+        <li><a class="nav-link" href="#speakers">Speakers</a></li>
+        <li><a class="nav-link" href="#schedule">Schedule</a></li>
+        <li><a class="nav-link" href="#organizers">Organizers</a></li>
+        <li><a class="nav-link" href="#dates">Important Dates</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
       </ul>
-    </header>
+    </div>
   </div>
+</nav>
 
+<main>
+  <header class="hero pt-3 mb-4">
+    <img class="banner" width="1983" height="793" src="edge_pics/edge_2027_banner.png" alt="EDGE 2027 at CVPR in Seattle" fetchpriority="high">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-center pb-3 border-bottom">
+        <h1 class="fs-1 fw-bold mb-0 text-center">The 4th Workshop on <span>E</span>fficient and On-<span>D</span>evice <span>Ge</span>neration (<span>EDGE</span>)</h1>
+        <p class="h2">CVPR 2027, Seattle, Washington · June 20 or 21 (exact date TBA)</p>
+      </div>
+    </div>
+  </header>
 
+  <section id="overview" class="container overview" aria-labelledby="overview-title">
+    <h2 class="h1 text-center" id="overview-title">Overview and Call for Papers</h2>
+    <p class="lead">The <strong>Fourth Workshop on Efficient and On-Device Generation (EDGE)</strong> at CVPR 2027 brings together researchers advancing high-quality, efficient generative AI in computer vision. We focus on reducing training and inference costs, memory footprint, and latency, while enabling practical deployment on resource-constrained devices. EDGE 2027 also welcomes advances in real-time video, interactive world generation, and efficient 3D and multimodal synthesis.</p>
+    <section id="cfp" aria-label="Call for Papers">
+      <p class="lead">We welcome submissions on the following topics and related work.</p>
+      <div class="topics lead">
+        <details open>
+          <summary><strong>Modeling efficiency</strong></summary>
+          <ul>
+            <li>Design of efficient modules and algorithms for generative models.</li>
+            <li>Efficient architecture for generative models: auto-encoders, diffusion, GAN, autoregressive models, etc.</li>
+            <li>Efficient transformers and state-space models.</li>
+          </ul>
+        </details>
+        <details open>
+          <summary><strong>Training efficiency</strong></summary>
+          <ul>
+            <li>Methods for reducing the memory footprint of training generative models.</li>
+            <li>Using knowledge distillation to support model compression.</li>
+            <li>Hardware-aware training acceleration and energy-efficient computing.</li>
+            <li>Online training under edge constraints.</li>
+            <li>Parameter-efficient tuning.</li>
+            <li>Mixed pre-training to enable downstream tasks via lightweight tuning.</li>
+          </ul>
+        </details>
+        <details open>
+          <summary><strong>Inference efficiency</strong></summary>
+          <ul>
+            <li>Techniques for reducing the computational complexity of generative models, such as quantization, sparsification, and MoEs.</li>
+            <li>Advanced sampling techniques for fast inference.</li>
+            <li>Approaches for efficient deployment and distribution of generative models across multiple devices or edge devices.</li>
+            <li>Hardware-aware inference acceleration and energy-efficient computing.</li>
+          </ul>
+        </details>
+        <details open>
+          <summary><strong>Data efficiency</strong></summary>
+          <ul>
+            <li>Few-shot diffusion models.</li>
+            <li>Generative model fine-tuning.</li>
+            <li>Training generative models with less data.</li>
+          </ul>
+        </details>
+        <details open>
+          <summary><strong>Application-specific efficiency</strong></summary>
+          <ul>
+            <li>Applications of efficient generative AI in computer vision, such as image and video generation, image and video editing, style transfer, and super-resolution.</li>
+            <li>Efficient personalization and post-generation editing.</li>
+            <li>Efficient generative models for real-time video synthesis: talking heads, virtual try-on, and game engines.</li>
+          </ul>
+        </details>
+      </div>
+      <p class="lead edge-info"><strong>CVPR 2027 workshop accepted.</strong> EDGE will take place in Seattle, Washington, on <strong>June 20 or 21, 2027</strong>. The specific date, session time, and room will be announced. Paper submission guidelines, deadlines, and the OpenReview link will be posted once finalized.</p>
+      <p class="lead"><img src="edge_pics/x.svg" alt="X" width="20" height="20" class="me-1"> Please follow <a href="https://x.com/felixudr" target="_blank" rel="noopener noreferrer">@felixudr</a> for announcements and updates.</p>
+    </section>
+  </section>
+  <hr>
 
-<!--<br>-->
-<!--<hr>-->
-<!--<br>-->
-<div class="text-center" id="overview"><h1>Overview and Call for Papers</h1></div><br>
-<div class="container">
-<p class="lead">The <strong>Fourth Workshop on Efficient and On-Device Generation (EDGE)</strong> at CVPR 2027 brings together researchers advancing high-quality, efficient generative AI in computer vision. We focus on reducing training and inference costs, memory footprint, and latency, while enabling practical deployment on resource-constrained devices. EDGE 2027 also welcomes advances in real-time video, interactive world generation, and efficient 3D and multimodal synthesis.</p>
-<p class="lead">
-The topics involved in the workshop include but are not limited to:
-</p>
+  <section id="speakers" class="container text-center" aria-labelledby="speakers-title">
+    <h2 class="h1" id="speakers-title">Speakers</h2>
+    <p class="hint">Select a portrait for a bio or a name for the speaker’s website.</p>
+    <div class="people speakers row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4 justify-content-center edge-speaker-grid">
+        <article class="person col edge-col" id="person-diego">
+          <button class="portrait" type="button" data-profile="diego" aria-label="Read Diego Rivas’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/diego_rivas.jpg" alt="Diego Rivas" data-fallback="edge_pics/placeholder_diego_rivas.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://www.linkedin.com/in/drivasco/" target="_blank" rel="noopener noreferrer">Diego Rivas</a></h3>
+          <p class="affiliation">Google DeepMind</p>
+          <p class="bio" hidden>Diego Rivas is a group product manager at Google DeepMind working on Project Genie. His team brings real-time world simulation to people who want to create and explore interactive environments.</p>
+        </article>
+        <article class="person col edge-col" id="person-yilun">
+          <button class="portrait" type="button" data-profile="yilun" aria-label="Read Yilun Du’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/yilun_du.png" alt="Yilun Du" data-fallback="edge_pics/placeholder_yilun_du.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://yilundu.github.io/" target="_blank" rel="noopener noreferrer">Yilun Du</a></h3>
+          <p class="affiliation">Harvard University</p>
+          <p class="bio" hidden>Yilun Du leads the Embodied Minds Lab at Harvard University. His research explores how diffusion models can plan actions by progressively refining possible trajectories.</p>
+        </article>
+        <article class="person col edge-col" id="person-arash">
+          <button class="portrait" type="button" data-profile="arash" aria-label="Read Arash Vahdat’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/arash_vahdat.jpg" alt="Arash Vahdat" data-fallback="edge_pics/placeholder_arash_vahdat.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://research.nvidia.com/person/arash-vahdat" target="_blank" rel="noopener noreferrer">Arash Vahdat</a></h3>
+          <p class="affiliation">NVIDIA</p>
+          <p class="bio" hidden>Arash Vahdat leads the GenAIR team at NVIDIA Research. His work on FastGen-PDD speeds up image and video generation by predicting several denoising steps in a single pass through a neural network.</p>
+        </article>
+        <article class="person col edge-col" id="person-vikas">
+          <button class="portrait" type="button" data-profile="vikas" aria-label="Read Vikas Chandra’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/vikas_chandra.jpg" alt="Vikas Chandra" data-fallback="edge_pics/placeholder_vikas_chandra.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://v-chandra.github.io/" target="_blank" rel="noopener noreferrer">Vikas Chandra</a></h3>
+          <p class="affiliation">Atoms</p>
+          <p class="bio" hidden>Vikas Chandra leads AI at Atoms, where he develops foundation models for machines that interact with the physical world. At Meta Reality Labs, he led work on efficient on-device AI for smart glasses and other mixed reality products.</p>
+        </article>
+        <article class="person col edge-col" id="person-shuangfei">
+          <button class="portrait" type="button" data-profile="shuangfei" aria-label="Read Shuangfei Zhai’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/shuangfei.jpeg" alt="Shuangfei Zhai" data-fallback="edge_pics/placeholder_shuangfei_zhai.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://www.linkedin.com/in/shuangfei-zhai/" target="_blank" rel="noopener noreferrer">Shuangfei Zhai</a></h3>
+          <p class="affiliation">Google DeepMind</p>
+          <p class="bio" hidden>Shuangfei Zhai studies how normalizing flows can generate images and video. His work includes TarFlow, which uses transformers to model image patches, and STARFlow-V, which extends flow-based generation to video.</p>
+        </article>
+        <article class="person col edge-col" id="person-xiaoyu">
+          <button class="portrait" type="button" data-profile="xiaoyu" aria-label="Read Xiaoyu Xiang’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/xiaoyu_xiang.png" alt="Xiaoyu Xiang" data-fallback="edge_pics/placeholder_xiaoyu_xiang.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://xiaoyux1ang.github.io/" target="_blank" rel="noopener noreferrer">Xiaoyu Xiang</a></h3>
+          <p class="affiliation">Meta Reality Labs</p>
+          <p class="bio" hidden>Xiaoyu Xiang is a research scientist and technical lead at Meta Reality Labs. Her work on AssetGen and WorldGen turns text prompts into 3D assets and interactive environments.</p>
+        </article>
+        <article class="person col edge-col" id="person-haven">
+          <button class="portrait" type="button" data-profile="haven" aria-label="Read Haven Feng’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/haven_feng.jpg" alt="Haven Feng" data-fallback="edge_pics/placeholder_haven_feng.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://havenfeng.github.io/" target="_blank" rel="noopener noreferrer">Haven Feng</a></h3>
+          <p class="affiliation">UC Berkeley / Stealth</p>
+          <p class="bio" hidden>Haven Feng studies controllable world models at UC Berkeley. His work on StreamForce lets users steer motion as a video is generated by changing the strength and direction of forces in the scene.</p>
+        </article>
+        <article class="person col edge-col" id="person-yinfei">
+          <button class="portrait" type="button" data-profile="yinfei" aria-label="Read Yinfei Yang’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/yinfei_sq.png" alt="Yinfei Yang" data-fallback="edge_pics/placeholder_yinfei_yang.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://sites.google.com/site/yinfeiyang" target="_blank" rel="noopener noreferrer">Yinfei Yang</a></h3>
+          <p class="affiliation">Elorian</p>
+          <p class="bio" hidden>Yinfei Yang studies visual reasoning and how models learn from images and language. His work includes research on large-scale image–text training at Google and the MM1 family of multimodal models at Apple.</p>
+        </article>
+    </div>
+  </section>
+  <hr>
 
+  <section id="schedule" class="container text-center">
+    <h2 class="h1">Schedule</h2>
+    <p class="lead">The EDGE 2027 speaker program and exact workshop time will be announced soon.</p>
+    <p class="site-history">Workshop dates: June 20–21, 2027 · Seattle, Washington (EDGE session date TBA)</p>
+  </section>
+  <hr>
+
+  <section id="accepted-papers" class="container text-center">
+    <h2 class="h1">Accepted Papers</h2>
+    <p class="lead">Paper submission information and accepted papers for EDGE 2027 will be posted here when available.</p>
+  </section>
+  <hr>
+
+  <section id="organizers" class="container text-center" aria-labelledby="organizers-title">
+    <h2 class="h1" id="organizers-title">Organizing Committee</h2>
+    <p class="hint">Select a portrait for a bio or a name for the organizer’s website.</p>
+    <div class="people organizers row row-cols-2 row-cols-md-3 g-4 justify-content-center edge-organizer-grid">
+        <article class="person col edge-col" id="person-felix">
+          <button class="portrait" type="button" data-profile="felix" aria-label="Read Felix Juefei-Xu’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/felix.jpg" alt="Felix Juefei-Xu" data-fallback="edge_pics/placeholder_felix_juefei_xu.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://xujuefei.com/" target="_blank" rel="noopener noreferrer">Felix Juefei-Xu</a></h3>
+          <p class="affiliation">Google DeepMind</p>
+          <p class="bio" hidden>Felix Juefei-Xu is a research scientist at Google DeepMind working on Gemini Omni. His research spans multimodal foundation models, video generation, and world modeling. He co-organized and hosted the first three editions of EDGE at CVPR.</p>
+        </article>
+        <article class="person col edge-col" id="person-chenfeng">
+          <button class="portrait" type="button" data-profile="chenfeng" aria-label="Read Chenfeng Xu’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/chenfeng.png" alt="Chenfeng Xu" data-fallback="edge_pics/placeholder_chenfeng_xu.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://www.chenfengx.com/" target="_blank" rel="noopener noreferrer">Chenfeng Xu</a></h3>
+          <p class="affiliation">UT Austin</p>
+          <p class="bio" hidden>Chenfeng Xu is an assistant professor of computer science at UT Austin. He develops efficient machine learning systems for video generation, language models, and robotics.</p>
+        </article>
+        <article class="person col edge-col" id="person-tingbo">
+          <button class="portrait" type="button" data-profile="tingbo" aria-label="Read Tingbo Hou’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/tingbo1.jpeg" alt="Tingbo Hou" data-fallback="edge_pics/placeholder_tingbo_hou.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://scholar.google.com/citations?user=u-UDZcsAAAAJ" target="_blank" rel="noopener noreferrer">Tingbo Hou</a></h3>
+          <p class="affiliation">Google DeepMind</p>
+          <p class="bio" hidden>Tingbo Hou works on efficient image generation for mobile devices. His projects include MobileDiffusion, which generates images from text in under a second on a smartphone.</p>
+        </article>
+        <article class="person col edge-col" id="person-ziqi">
+          <button class="portrait" type="button" data-profile="ziqi" aria-label="Read Ziqi Huang’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/ziqi_huang.jpg" alt="Ziqi Huang" data-fallback="edge_pics/placeholder_ziqi_huang.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://ziqihuangg.github.io/" target="_blank" rel="noopener noreferrer">Ziqi Huang</a></h3>
+          <p class="affiliation">Nanyang Technological University</p>
+          <p class="bio" hidden>Ziqi Huang studies video generation and visual reasoning at Nanyang Technological University. She co-developed VBench, a benchmark for evaluating video generation models.</p>
+        </article>
+        <article class="person col edge-col" id="person-tianrui">
+          <button class="portrait" type="button" data-profile="tianrui" aria-label="Read Tianrui Feng’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/tianrui_feng.jpg" alt="Tianrui Feng" data-fallback="edge_pics/placeholder_tianrui_feng.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://jerryfeng2003.github.io/" target="_blank" rel="noopener noreferrer">Tianrui Feng</a></h3>
+          <p class="affiliation">UT Austin</p>
+          <p class="bio" hidden>Tianrui Feng is a computer science PhD student at UT Austin. He co-developed StreamDiffusionV2, a system for generating interactive video in real time.</p>
+        </article>
+        <article class="person col edge-col" id="person-shijia">
+          <button class="portrait" type="button" data-profile="shijia" aria-label="Read Shijia Yang’s bio" aria-haspopup="dialog" aria-controls="profile">
+            <img class="rounded-circle" width="200" height="200" src="edge_pics/shijia.jpg" alt="Shijia Yang" data-fallback="edge_pics/placeholder_shijia_yang.svg" loading="lazy" decoding="async">
+          </button>
+          <h3 class="fw-normal"><a href="https://bronyayang.github.io/personal_website/" target="_blank" rel="noopener noreferrer">Shijia Yang</a></h3>
+          <p class="affiliation">UT Austin</p>
+          <p class="bio" hidden>Shijia Yang studies how multimodal models represent visual information and how to keep generated captions grounded in the objects visible in an image.</p>
+        </article>
+    </div>
+  </section>
+  <hr>
+
+  <section id="dates" class="container">
+    <h2 class="h1 text-center">Important Dates</h2>
     <ul class="lead">
-
-    <li> <strong>Modeling efficiency:</strong> </li>
-	
-		<ul>
-		<li> Design of efficient modules and algorithms for generative models. </li>
-		<li> Efficient architecture for generative models: auto-encoders, diffusion, GAN, autoregressive models, etc. </li>
-		<li> Efficient transformers and state-space models. </li>
-		</ul>
-    
-    <li> <strong>Training efficiency:</strong> </li>
-	
-		<ul>
-		<li> Methods for reducing the memory footprint of training generative models. </li>
-		<li> Using knowledge distillation to support model compression. </li>
-		<li> Hardware-aware training acceleration and energy efficient computing. </li>
-		<li> Online training under edge constraints. </li>
-		<li> Parameter efficient tuning. </li>	
-		<li> Mixed pre-training to enable downstream tasks via lightweight tuning. </li>
-		</ul>
-	    
-    <li> <strong>Inference efficiency:</strong> </li>
-		
-		<ul>
-		<li> Techniques for reducing the computational complexity of generative models, such as quantization, sparsification, and MoEs. </li>
-		<li> Advanced sampling techniques for fast inference. </li>
-		<li> Approaches for efficient deployment and distribution generative models across multiple devices or edge devices. </li>	
-		<li> Hardware-aware inference acceleration and energy efficient computing. </li>
-		</ul>
-		
-
-    <li> <strong>Data efficiency:</strong> </li>
-					
-		<ul>
-		<li> Few-shot diffusion model. </li>
-		<li> Generative model finetuning. </li>
-		<li> Training generative models with fewer data. </li>					
-		</ul>					
-
-    <li> <strong>Application-specific efficiency:</strong> </li>
-					
-		<ul>
-		<li> Applications of efficient generative AI in computer vision, such as image / video generation, image / video editing, style transfer, and super-resolution. </li>
-		<li> Efficient personalization and post-generation editing. </li>
-		<li> Efficient generative models for real-time video synthesis: talking head, vitual try-on, gaming engine, etc. </li>						
-		</ul>
- 
+      <li><strong>EDGE 2027 workshop:</strong> June 20 or 21, 2027 (exact day, time, and room TBA)</li>
+      <li><strong>Submission deadline:</strong> To be announced</li>
+      <li><strong>Author notification:</strong> To be announced</li>
+      <li><strong>Camera-ready deadline:</strong> To be announced</li>
     </ul>
+  </section>
+  <hr>
 
-<p class="lead edge-info"><strong>CVPR 2027 workshop accepted.</strong> EDGE will take place in Seattle, Washington, on <strong>June 20 or 21, 2027</strong>; the specific date, session time, and room will be announced. Paper submission guidelines, deadlines, and the OpenReview link will be posted once finalized.</p>
-<p class="lead"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/X_logo_2023.svg" alt="X logo" style="width:20px;height:20px;vertical-align:middle;margin-right:5px;"> Please follow <a href="https://x.com/felixudr" target="_blank" rel="noopener">@felixudr</a> for announcements and updates.</p>
-</div><br><hr><br>
-<div class="text-center" id="speakers"><h1>Speakers</h1></div><br>
-<div class="container text-center"><div class="row row-cols-2 row-cols-md-3 row-cols-xl-4 g-4 justify-content-center edge-speaker-grid"><div class="col edge-col"><a href="https://www.linkedin.com/in/drivasco/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/diego_rivas.jpg" alt="Diego Rivas" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_diego_rivas.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Diego Rivas</h3></a><p style="color:grey">Google DeepMind</p></div>
-<div class="col edge-col"><a href="https://yilundu.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://genbot-workshop.github.io/gfx/speakers/yilun_du.png" alt="Yilun Du" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_yilun_du.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Yilun Du</h3></a><p style="color:grey">Harvard University</p></div>
+  <section id="sponsor" class="container text-center">
+    <h2 class="h1">Sponsor</h2>
+    <p class="lead">Interested in sponsoring EDGE 2027? Please <a href="#contact">contact the organizing committee</a>.</p>
+  </section>
+</main>
 
-<!-- <div class="col edge-col"><a href="https://research.nvidia.com/person/arash-vahdat" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://research.nvidia.com/sites/default/files/person/IMG_0230-10.jpg" alt="Arash Vahdat" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_arash_vahdat.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Arash Vahdat</h3></a><p style="color:grey">NVIDIA</p><span class="edge-status">Tentative</span></div> -->
+<footer class="py-5 text-center text-body-secondary bg-body-tertiary" id="contact">
+  <div class="container">
+    <h2 class="visually-hidden">Contact</h2>
+    <p>Please contact <a href="mailto:juefei.xu@gmail.com">Felix Juefei-Xu</a> or <a href="mailto:houtingbo@gmail.com">Tingbo Hou</a> if you have questions.</p>
+    <p>Layout adapted from the <a href="https://cvpr26-edge.github.io/">CVPR 2026 EDGE workshop website</a>.</p>
+    <p>CVPR 2027 EDGE Workshop</p>
+    <p class="mb-0"><a href="#top">Back to top</a></p>
+  </div>
+</footer>
 
-<div class="col edge-col"><a href="https://research.nvidia.com/person/arash-vahdat" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://research.nvidia.com/sites/default/files/person/IMG_0230-10.jpg" alt="Arash Vahdat" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_arash_vahdat.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Arash Vahdat</h3></a><p style="color:grey">NVIDIA</p></div>
-
-
-
-<div class="col edge-col"><a href="https://v-chandra.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://avatars.githubusercontent.com/u/16296427?s=1024" alt="Vikas Chandra" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_vikas_chandra.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Vikas Chandra</h3></a><p style="color:grey">Atoms</p></div>
-<div class="col edge-col"><a href="https://www.linkedin.com/in/shuangfei-zhai/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/shuangfei.jpeg" alt="Shuangfei Zhai" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_shuangfei_zhai.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Shuangfei Zhai</h3></a><p style="color:grey">Google DeepMind</p></div>
-<div class="col edge-col"><a href="https://xiaoyux1ang.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://ecv-workshop.github.io/images/Xiaoyu.png" alt="Xiaoyu Xiang" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_xiaoyu_xiang.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Xiaoyu Xiang</h3></a><p style="color:grey">Meta Reality Labs</p></div>
-<div class="col edge-col"><a href="https://havenfeng.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="https://havenfeng.github.io/images/HavenFeng_v2.jpg?v=2" alt="Haven Feng" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_haven_feng.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Haven Feng</h3></a><p style="color:grey">UC Berkeley / Stealth</p></div>
-<div class="col edge-col"><a href="https://sites.google.com/site/yinfeiyang" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/yinfei_sq.png" alt="Yinfei Yang" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_yinfei_yang.svg'"><rect width="100%" height="100%"></rect><h3 class="fw-normal">Yinfei Yang</h3></a><p style="color:grey">Elorian</p></div></div></div><br><hr><br>
-<div class="text-center" id="schedule"><h1>Schedule</h1></div><br><div class="container text-center"><p class="lead">The EDGE 2027 speaker program and exact workshop time will be announced soon.</p><p class="site-history">Workshop dates: June 20–21, 2027 · Seattle, Washington (EDGE session date TBA)</p></div><br><hr><br>
-<div class="text-center" id="accepted-papers"><h1>Accepted Papers</h1></div><br><div class="container text-center"><p class="lead">Paper submission information and accepted papers for EDGE 2027 will be posted here when available.</p></div><br><hr><br>
-<div class="text-center" id="organizers"><h1>Organizing Committee</h1></div><br><div class="container text-center"><div class="row row-cols-2 row-cols-md-3 row-cols-lg-3 g-4 justify-content-center edge-organizer-grid"><div class="col edge-col"><a href="https://xujuefei.com/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/felix.jpg" alt="Felix Juefei-Xu" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_felix_juefei_xu.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Felix Juefei-Xu</h5></a><p style="color:grey">Google DeepMind</p></div>
-<div class="col edge-col"><a href="https://www.chenfengx.com/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/chenfeng.png" alt="Chenfeng Xu" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_chenfeng_xu.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Chenfeng Xu</h5></a><p style="color:grey">UT Austin</p></div>
-<div class="col edge-col"><a href="https://scholar.google.com/citations?user=u-UDZcsAAAAJ" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/tingbo1.jpeg" alt="Tingbo Hou" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_tingbo_hou.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Tingbo Hou</h5></a><p style="color:grey">Google DeepMind</p></div>
-<div class="col edge-col"><a href="https://ziqihuangg.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/ziqi_huang.jpg" alt="Ziqi Huang" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_ziqi_huang.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Ziqi Huang</h5></a><p style="color:grey">Nanyang Technological University</p></div>
-<div class="col edge-col"><a href="https://jerryfeng2003.github.io/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/tianrui_feng.jpg" alt="Tianrui Feng" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_tianrui_feng.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Tianrui Feng</h5></a><p style="color:grey">UT Austin</p></div>
-<div class="col edge-col"><a href="https://bronyayang.github.io/personal_website/" target="_blank" rel="noopener noreferrer"><img class="rounded-circle" src="edge_pics/shijia.jpg" alt="Shijia Yang" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='edge_pics/placeholder_shijia_yang.svg'"><rect width="100%" height="100%"></rect><h5 class="fw-normal">Shijia Yang</h5></a><p style="color:grey">UT Austin</p></div></div></div><br><hr><br>
-<div class="text-center" id="dates"><h1>Important Dates</h1></div><br><div class="container lead"><ul class="lead"><li><strong>EDGE 2027 workshop:</strong> June 20 or 21, 2027 (exact day, time, and room TBA)</li><li><strong>Submission deadline:</strong> To be announced</li><li><strong>Author notification:</strong> To be announced</li><li><strong>Camera-ready deadline:</strong> To be announced</li></ul></div><br><hr><br>
-<div class="text-center" id="sponsor"><h1>Sponsor</h1></div><br><div class="container text-center"><p class="lead">Interested in sponsoring EDGE 2027? Please <a href="#contact">contact the organizing committee</a>.</p></div><br>
-<footer class="py-5 text-center text-body-secondary bg-body-tertiary" id="contact"><p>Please contact <a href="mailto:juefei.xu@gmail.com">Felix Juefei-Xu</a> or <a href="mailto:houtingbo@gmail.com">Tingbo Hou</a> if you have questions.</p><p>Layout adapted from the <a href="https://cvpr26-edge.github.io/">CVPR 2026 EDGE workshop website</a>.</p><p>CVPR 2027 EDGE Workshop</p><p class="mb-0"><a href="#">Back to top</a></p></footer>
-</body></html>
+<dialog id="profile" aria-labelledby="profile-name" aria-describedby="profile-affiliation profile-bio">
+  <form method="dialog"><button class="dismiss btn-close" aria-label="Close biography" autofocus></button></form>
+  <div class="portrait" id="profile-photo"></div>
+  <h2 id="profile-name"></h2>
+  <p id="profile-affiliation"></p>
+  <p id="profile-bio"></p>
+  <a id="profile-site" target="_blank" rel="noopener noreferrer">Visit website</a>
+</dialog>
+<script src="bootstrap.bundle.min.js"></script>
+<script src="workshop.js"></script>
+</body>
+</html>

@@ -4,109 +4,177 @@
       "name": "Diego Rivas",
       "aff": "Google DeepMind",
       "url": "https://www.linkedin.com/in/drivasco/",
-      "img": "edge_pics/placeholder_diego_rivas.svg",
+      "img": "edge_pics/diego_rivas.jpg",
       "status": "",
-      "is_placeholder": true
+      "is_placeholder": false,
+      "bio": "Diego Rivas is a group product manager at Google DeepMind working on Project Genie. His team brings real-time world simulation to people who want to create and explore interactive environments.",
+      "bio_sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+        "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+      ]
     },
     {
       "name": "Yilun Du",
       "aff": "Harvard University",
       "url": "https://yilundu.github.io/",
-      "img": "https://genbot-workshop.github.io/gfx/speakers/yilun_du.png",
+      "img": "edge_pics/yilun_du.png",
       "status": "",
-      "is_placeholder": false
+      "is_placeholder": false,
+      "bio": "Yilun Du leads the Embodied Minds Lab at Harvard University. His research explores how diffusion models can plan actions by progressively refining possible trajectories.",
+      "bio_sources": [
+        "https://yilundu.github.io/",
+        "https://proceedings.mlr.press/v162/janner22a.html"
+      ],
+      "photo_source": "https://genbot-workshop.github.io/gfx/speakers/yilun_du.png"
     },
     {
       "name": "Arash Vahdat",
       "aff": "NVIDIA",
       "url": "https://research.nvidia.com/person/arash-vahdat",
-      "img": "https://research.nvidia.com/sites/default/files/person/IMG_0230-10.jpg",
-      "status": "Tentative",
-      "is_placeholder": false
+      "img": "edge_pics/arash_vahdat.jpg",
+      "status": "",
+      "is_placeholder": false,
+      "bio": "Arash Vahdat leads the GenAIR team at NVIDIA Research. His work on FastGen-PDD speeds up image and video generation by predicting several denoising steps in a single pass through a neural network.",
+      "bio_sources": [
+        "https://research.nvidia.com/person/arash-vahdat",
+        "https://research.nvidia.com/publication/2026-07_fastgen-pdd-parallel-decoding-distillation-image-and-video-generation"
+      ],
+      "photo_source": "https://research.nvidia.com/sites/default/files/person/IMG_0230-10.jpg"
     },
     {
       "name": "Vikas Chandra",
       "aff": "Atoms",
       "url": "https://v-chandra.github.io/",
-      "img": "https://avatars.githubusercontent.com/u/16296427?s=1024",
+      "img": "edge_pics/vikas_chandra.jpg",
       "status": "",
-      "is_placeholder": false
+      "is_placeholder": false,
+      "bio": "Vikas Chandra leads AI at Atoms, where he develops foundation models for machines that interact with the physical world. At Meta Reality Labs, he led work on efficient on-device AI for smart glasses and other mixed reality products.",
+      "bio_sources": [
+        "https://v-chandra.github.io/"
+      ],
+      "photo_source": "https://avatars.githubusercontent.com/u/16296427?s=1024"
     },
     {
       "name": "Shuangfei Zhai",
       "aff": "Google DeepMind",
       "url": "https://www.linkedin.com/in/shuangfei-zhai/",
-      "img": "edge_pics/placeholder_shuangfei_zhai.svg",
+      "img": "edge_pics/shuangfei.jpeg",
       "status": "",
-      "is_placeholder": true
+      "is_placeholder": false,
+      "bio": "Shuangfei Zhai studies how normalizing flows can generate images and video. His work includes TarFlow, which uses transformers to model image patches, and STARFlow-V, which extends flow-based generation to video.",
+      "bio_sources": [
+        "https://machinelearning.apple.com/research/normalizing-flows",
+        "https://machinelearning.apple.com/research/starflow-v-video-modeling"
+      ]
     },
     {
       "name": "Xiaoyu Xiang",
       "aff": "Meta Reality Labs",
       "url": "https://xiaoyux1ang.github.io/",
-      "img": "https://ecv-workshop.github.io/images/Xiaoyu.png",
+      "img": "edge_pics/xiaoyu_xiang.png",
       "status": "",
-      "is_placeholder": false
+      "is_placeholder": false,
+      "bio": "Xiaoyu Xiang is a research scientist and technical lead at Meta Reality Labs. Her work on AssetGen and WorldGen turns text prompts into 3D assets and interactive environments.",
+      "bio_sources": [
+        "https://xiaoyux1ang.github.io/"
+      ],
+      "photo_source": "https://ecv-workshop.github.io/images/Xiaoyu.png"
     },
     {
       "name": "Haven Feng",
       "aff": "UC Berkeley / Stealth",
       "url": "https://havenfeng.github.io/",
-      "img": "https://havenfeng.github.io/images/HavenFeng_v2.jpg?v=2",
+      "img": "edge_pics/haven_feng.jpg",
       "status": "",
-      "is_placeholder": false
+      "is_placeholder": false,
+      "bio": "Haven Feng studies controllable world models at UC Berkeley. His work on StreamForce lets users steer motion as a video is generated by changing the strength and direction of forces in the scene.",
+      "bio_sources": [
+        "https://havenfeng.github.io/"
+      ],
+      "photo_source": "https://havenfeng.github.io/images/HavenFeng_v2.jpg?v=2"
     },
     {
       "name": "Yinfei Yang",
       "aff": "Elorian",
       "url": "https://sites.google.com/site/yinfeiyang",
-      "img": "edge_pics/placeholder_yinfei_yang.svg",
+      "img": "edge_pics/yinfei_sq.png",
       "status": "",
-      "is_placeholder": true
+      "is_placeholder": false,
+      "bio": "Yinfei Yang studies visual reasoning and how models learn from images and language. His work includes research on large-scale image–text training at Google and the MM1 family of multimodal models at Apple.",
+      "bio_sources": [
+        "https://sites.google.com/site/yinfeiyang",
+        "https://proceedings.mlr.press/v139/jia21b.html",
+        "https://machinelearning.apple.com/research/mm1-methods-analysis-insights"
+      ]
     }
   ],
   "organizers": [
     {
-      "name": "Felix Juefei Xu",
+      "name": "Felix Juefei-Xu",
       "aff": "Google DeepMind",
       "url": "https://xujuefei.com/",
-      "img": "edge_pics/felix_louvre_zoom.jpg",
-      "is_placeholder": false
+      "img": "edge_pics/felix.jpg",
+      "is_placeholder": false,
+      "bio": "Felix Juefei-Xu is a research scientist at Google DeepMind working on Gemini Omni. His research spans multimodal foundation models, video generation, and world modeling. He co-organized and hosted the first three editions of EDGE at CVPR.",
+      "bio_sources": [
+        "https://xujuefei.com/"
+      ]
     },
     {
       "name": "Chenfeng Xu",
       "aff": "UT Austin",
       "url": "https://www.chenfengx.com/",
       "img": "edge_pics/chenfeng.png",
-      "is_placeholder": false
+      "is_placeholder": false,
+      "bio": "Chenfeng Xu is an assistant professor of computer science at UT Austin. He develops efficient machine learning systems for video generation, language models, and robotics.",
+      "bio_sources": [
+        "https://www.chenfengx.com/"
+      ]
     },
     {
       "name": "Tingbo Hou",
       "aff": "Google DeepMind",
       "url": "https://scholar.google.com/citations?user=u-UDZcsAAAAJ",
       "img": "edge_pics/tingbo1.jpeg",
-      "is_placeholder": false
+      "is_placeholder": false,
+      "bio": "Tingbo Hou works on efficient image generation for mobile devices. His projects include MobileDiffusion, which generates images from text in under a second on a smartphone.",
+      "bio_sources": [
+        "https://research.google/blog/mobilediffusion-rapid-text-to-image-generation-on-device/"
+      ]
     },
     {
       "name": "Ziqi Huang",
       "aff": "Nanyang Technological University",
       "url": "https://ziqihuangg.github.io/",
-      "img": "edge_pics/ziqi.jpg",
-      "is_placeholder": false
+      "img": "edge_pics/ziqi_huang.jpg",
+      "is_placeholder": false,
+      "bio": "Ziqi Huang studies video generation and visual reasoning at Nanyang Technological University. She co-developed VBench, a benchmark for evaluating video generation models.",
+      "bio_sources": [
+        "https://ziqihuangg.github.io/"
+      ]
     },
     {
       "name": "Tianrui Feng",
       "aff": "UT Austin",
       "url": "https://jerryfeng2003.github.io/",
-      "img": "https://avatars.githubusercontent.com/u/110287681?s=1024&v=4",
-      "is_placeholder": false
+      "img": "edge_pics/tianrui_feng.jpg",
+      "is_placeholder": false,
+      "bio": "Tianrui Feng is a computer science PhD student at UT Austin. He co-developed StreamDiffusionV2, a system for generating interactive video in real time.",
+      "bio_sources": [
+        "https://jerryfeng2003.github.io/"
+      ]
     },
     {
       "name": "Shijia Yang",
       "aff": "UT Austin",
       "url": "https://bronyayang.github.io/personal_website/",
-      "img": "edge_pics/placeholder_shijia_yang.svg",
-      "is_placeholder": true
+      "img": "edge_pics/shijia.jpg",
+      "is_placeholder": false,
+      "bio": "Shijia Yang studies how multimodal models represent visual information and how to keep generated captions grounded in the objects visible in an image.",
+      "bio_sources": [
+        "https://bronyayang.github.io/personal_website/",
+        "https://arxiv.org/abs/2310.01779"
+      ]
     }
   ]
 }
